@@ -40,6 +40,19 @@ from .llm_mock import (
     MockLLM,
     ResponseRule
 )
+from .integration import (
+    LLMClientWrapper,
+    ReflectorAgentAdapter,
+    ReflectorTaskType,
+    ReflectorAgentRegistrar,
+    register_reflector_agent,
+    AgentEvaluationWorkflow,
+    WorkflowStep,
+    WorkflowResult,
+    WorkflowStepStatus,
+    WorkflowDecision,
+    create_evaluation_pipeline
+)
 
 __all__ = [
     "ReflectorAgent",
@@ -65,5 +78,16 @@ __all__ = [
     "LLMResponse",
     "ChatMessage",
     "MockLLM",
-    "ResponseRule"
+    "ResponseRule",
+    "LLMClientWrapper",
+    "ReflectorAgentAdapter",
+    "ReflectorTaskType",
+    "ReflectorAgentRegistrar",
+    "register_reflector_agent",
+    "AgentEvaluationWorkflow",
+    "WorkflowStep",
+    "WorkflowResult",
+    "WorkflowStepStatus",
+    "WorkflowDecision",
+    "create_evaluation_pipeline"
 ]
